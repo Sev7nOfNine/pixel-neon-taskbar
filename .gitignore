@@ -1,0 +1,5 @@
+# Build outputs
+app/target/
+app/tools/*/target/
+dist/
+*.zip

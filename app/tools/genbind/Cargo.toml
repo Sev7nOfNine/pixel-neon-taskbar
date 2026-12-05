@@ -1,0 +1,11 @@
+[package]
+name = "genbind"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Run once to (re)write tap/src/bindings.rs from the Windows metadata.
+[dependencies]
+windows-bindgen = "=0.58.0"
+
+[workspace]
